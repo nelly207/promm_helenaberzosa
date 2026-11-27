@@ -1,0 +1,16 @@
+export 'screens/menu_lateral.dart';
+export 'screens/actividad1/ejercicio1.dart';
+export 'screens/actividad1/ejercicio2.dart';
+export 'screens/actividad1/ejercicio3.dart';
+export 'screens/actividad1/ejercicio4.dart';
+export 'screens/actividad1/ejercicio5.dart';
+export 'screens/actividad2/ejercicio6.dart';
+export 'screens/actividad2/ejercicio7.dart';
+export 'screens/actividad2/ejercicio8.dart';
+export 'screens/actividad2/ejercicio9.dart';
+export 'screens/actividad3/ejercicio10.dart';
+export 'screens/actividad3/ejercicio11.dart';
+export 'screens/actividad4/ejercicio12.dart';
+export 'screens/actividad5/ejercicio13.dart';
+export 'screens/actividad5/ejercicio14.dart';
+export 'screens/actividad5/ejercicio15.dart';
